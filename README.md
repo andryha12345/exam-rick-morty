@@ -1,16 +1,25 @@
-# React + Vite
+# Енциклопедія персонажів (Rick and Morty)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+![CI/CD](https://github.com)
 
-Currently, two official plugins are available:
+Застосунок на React + Vite для пошуку та фільтрації персонажів із Rick and Morty API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* **Репозиторій на GitHub:** https://github.com/andryha12345/exam-rick-morty.git
+* **Сайт на Render:** https://exam-rick-morty.onrender.com
 
-## React Compiler
+## Команди запуску
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Встановлення залежностей:
+```bash
+npm install
+```
 
-## Expanding the Oxlint configuration
+Запуск проєкту:
+```bash
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Запуск тестів:
+```bash
+npm run test:run
+```
