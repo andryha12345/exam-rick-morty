@@ -1,6 +1,6 @@
 const statuses = {
   Alive: 'Живий',
-  Dead: 'Мертвий',
+  Dead: 'Живий',
   unknown: 'Невідомо',
 }
 
